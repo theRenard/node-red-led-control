@@ -1,6 +1,23 @@
 {
   "version": 1,
-  "lastCommit": null,
-  "generatedAt": null,
-  "entries": {}
+  "lastCommit": "2292cef37d5ec924010b007ee778ab536056f1e4",
+  "generatedAt": "2026-12-13T21:57:29.008Z",
+  "entries": {
+    "entries/2018-06-a-snake-in-a-box.md": {
+      "sha": "cf1f39032ae5a797ab41825f96a388cf6b71f100d5416883f0cd45d47151e5aa",
+      "locked": false
+    },
+    "entries/2018-07-a-alphabet-by-hand.md": {
+      "sha": "2f027d1f37ecc49005f5133275bafeb24882fb93b05b892b7e3057f746ee16e4",
+      "locked": false
+    },
+    "entries/2018-07-b-callback-whack-a-mole.md": {
+      "sha": "be946149c9133ce5201795d809ba131ab1d7d1e53d9762503691a913103c521b",
+      "locked": false
+    },
+    "entries/2018-07-c-one-at-a-time.md": {
+      "sha": "94fcb866f031bbd02b742560d45dff0ea34b4aa291f6bd88a17cc33b16b21f4d",
+      "locked": false
+    }
+  }
 }
