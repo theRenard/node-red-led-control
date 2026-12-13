@@ -3,7 +3,7 @@ title: "A little snake in an 8x8 box"
 date: 2018-06-17
 summary: "I wanted a Node-RED node that lights up an LED matrix, and spent the first sessions making a dot bounce around like a screensaver."
 tags: ["project", "node-red", "hardware"]
-status: "draft"
+status: "published"
 period:
   from: 2018-06-12
   to: 2018-06-17

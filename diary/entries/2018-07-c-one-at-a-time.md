@@ -3,7 +3,7 @@ title: "One message at a time, please"
 date: 2018-07-01
 summary: "Pins, brightness and delay moved into the editor panel, a running guard stopped messages from trampling each other, and the node got an icon."
 tags: ["project", "node-red"]
-status: "draft"
+status: "published"
 period:
   from: 2018-07-01
   to: 2018-07-01

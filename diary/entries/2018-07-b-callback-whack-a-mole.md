@@ -3,7 +3,7 @@ title: "Whack-a-mole with a callback"
 date: 2018-07-01
 summary: "Clearing the display and firing the callback at the right moment took a surprising number of tries, most of them labelled just 'test'."
 tags: ["project", "debugging"]
-status: "draft"
+status: "published"
 period:
   from: 2018-07-01
   to: 2018-07-01

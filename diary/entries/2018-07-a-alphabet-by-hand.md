@@ -3,7 +3,7 @@ title: "Teaching eight bytes to spell"
 date: 2018-07-01
 summary: "The bouncing dot became a text scroller: a hand-pasted alphabet table, a font loop, and a callback so Node-RED knows when it is done."
 tags: ["project", "node-red", "hardware"]
-status: "draft"
+status: "published"
 period:
   from: 2018-07-01
   to: 2018-07-01
